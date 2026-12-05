@@ -9,6 +9,6 @@
     "sitemap": "node scripts/generate-sitemap.mjs"
   },
   "dependencies": {
-    "@dev-centr/themed-svg": "0.1.1"
+    "@devcentr/themed-svg": "0.1.1"
   }
 }
