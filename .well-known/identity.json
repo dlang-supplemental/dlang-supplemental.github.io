@@ -1,0 +1,40 @@
+{
+  "spec": "1",
+  "name": "dlang-supplemental",
+  "url": "https://dlang-supplemental.github.io",
+  "use": {
+    "default": "mark"
+  },
+  "resources": [
+    {
+      "id": "mark",
+      "role": "mark",
+      "colorway": "full",
+      "variants": [
+        {
+          "id": "mark",
+          "tag": "1",
+          "mediaType": "image/svg+xml",
+          "url": "https://dlang-supplemental.github.io/.well-known/identity/mark/1.svg",
+          "sha256": "c4c8f3eb0d6a8be3c75883da30067d982247a50cb055d8b8612159ca978b8f75",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "app-icon",
+      "role": "app-icon",
+      "colorway": "full",
+      "variants": [
+        {
+          "id": "app-icon-256",
+          "tag": "1",
+          "mediaType": "image/png",
+          "url": "https://dlang-supplemental.github.io/.well-known/identity/app-icon/1.png",
+          "sha256": "218702331b3afdd13772cfd0f16064ebd5bb97f12db476d97073c432a7baa38f",
+          "default": true
+        }
+      ]
+    }
+  ]
+}

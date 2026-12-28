@@ -21,6 +21,8 @@
 !images/**
 !logo.svg
 !logo-256.png
+!.well-known/
+!.well-known/**
 !.nojekyll
 !AGENTS.md
 !STYLE.adoc
